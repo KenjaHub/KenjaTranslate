@@ -1,8 +1,6 @@
 # KenjaTranslate Privacy Policy
 
-**Effective date** [Enter the official release date]
-
-**App operator** [Enter the full legal name of the App Store developer]
+**Effective date** December 1, 2026
 
 This policy applies to the KenjaTranslate iOS app. KenjaTranslate transcribes speech from audio playing on your device and provides on-device translation and optional cloud translation. You can use the app without creating a KenjaTranslate account.
 
@@ -40,7 +38,7 @@ You can also use the contact details below to request access to, correction of, 
 
 ## 7. Policy Updates and Contact Information
 
-When we update this policy, we will post the revised policy and its effective date on this page. If you have questions about this policy or how we process personal information, please contact the app operator.
+When we update this policy, we will post the revised policy and its effective date on this page. If you have questions about this policy or how we process personal information, please use the email address below.
 
 **Privacy contact email** support@kofukuai.com
 
@@ -48,9 +46,7 @@ When we update this policy, we will post the revised policy and its effective da
 
 # 贤者翻译（KenjaTranslate）隐私政策
 
-**生效日期**　【填写正式发布日期】
-
-**应用运营者**　【填写 App Store 开发者主体全称】
+**生效日期**　2026 年 12 月 1 日
 
 本政策适用于贤者翻译 iOS 应用。贤者翻译可将设备播放音频中的语音转写为字幕，并提供端侧翻译和可选的云端翻译。使用应用无需注册贤者翻译账号。
 
@@ -88,6 +84,6 @@ Apple App Store 负责订阅购买、付款和恢复购买。应用通过 Apple 
 
 ## 7. 政策更新与联系方式
 
-本政策更新时，我们会在本页面公布更新后的内容和生效日期。若对本政策或个人信息处理有疑问，请联系应用运营者。
+本政策更新时，我们会在本页面公布更新后的内容和生效日期。若对本政策或个人信息处理有疑问，请通过下方邮箱联系我们。
 
 **隐私联系邮箱**　support@kofukuai.com
