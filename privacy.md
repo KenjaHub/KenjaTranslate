@@ -12,7 +12,7 @@ On-Device AI is the default mode. The app processes transcripts and translations
 
 ## 2. Optional Cloud AI PRO Translation
 
-When you choose Cloud AI PRO and confirm that you want to start cloud translation, the app uses Apple Intelligence's Private Cloud Compute to translate captions. Each request includes the current finalized transcript segment, the last 1,000 characters at most from up to two preceding segments combined for context, and the target language. The transcript may contain personal information from the content you play. Cloud requests contain only the text and instructions needed for translation.
+When you choose Cloud AI PRO and tap Agree and Start Cloud Translation, the app uses Apple Intelligence's Private Cloud Compute to translate captions. Each request includes the current finalized transcript segment, the last 1,000 characters at most from up to two preceding segments combined for context, and the target language. The transcript may contain personal information from the content you play. Cloud requests contain only the text and instructions needed for translation.
 
 Apple's Private Cloud Compute processes this data solely to fulfill the request and securely returns the result to your device. According to Apple, Private Cloud Compute does not retain request data or results, and Apple cannot access the data it processes. The app saves the resulting cloud translation in your on-device history. [Apple Intelligence and Privacy](https://support.apple.com/en-euro/guide/iphone/iphe3f499e0e/ios)
 
@@ -22,16 +22,16 @@ The app automatically saves finalized transcripts, on-device and cloud translati
 
 ## 4. Subscriptions and Free Usage Allowances
 
-The App Store handles subscription purchases, payments, and purchase restoration. The app uses Apple's StoreKit to read and verify transaction information and subscription entitlements for KenjaTranslate so it can determine which features are available. It stores the verified date you first acquired the app and the time you used your weekly free session on your device to calculate the free trial period and weekly allowance. The app cannot access your payment card number or full payment details. [App Store and Privacy](https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/)
+The App Store handles subscription purchases, payments, and purchase restoration. The app uses Apple's StoreKit to read and verify transaction information and subscription entitlements for KenjaTranslate so it can determine which features are available. It stores the verified date you first acquired the app on your device to calculate the trial period. It stores the time of your most recent free weekly session in the device’s Keychain to enforce the weekly allowance, including after a reinstall on the same device if the entry is still available. The app cannot access your payment card number or full payment details. [App Store and Privacy](https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/)
 
 ## 5. Data Sharing and Protection
 
-The app uses Apple services for cloud translation and App Store transactions as described above. When the app shares personal information with a third party, we require the recipient to provide the same level of privacy protection as this policy and the applicable App Store Review Guidelines. The app does not include third-party advertising or analytics SDKs. We do not sell personal information or use it for advertising tracking. [Apple Privacy Policy](https://www.apple.com.cn/legal/privacy/)
+Apple Private Cloud Compute is the app’s only cloud translation provider. The app also uses Apple services for App Store transactions. When the app shares personal information with a third party, we require the recipient to provide the same level of privacy protection as this policy and the applicable App Store Review Guidelines. The app does not include third-party advertising or analytics SDKs. We do not sell personal information or use it for advertising tracking. [Apple Privacy Policy](https://www.apple.com.cn/legal/privacy/)
 
 ## 6. Stopping Processing, Accessing Data, and Deleting Data
 
 - **Stop audio and cloud processing.** Stop translation in the app or stop screen sharing in iOS to end the current session. For future sessions, choose On-Device AI or decline the cloud translation prompt to avoid sending new cloud requests.
-- **Access and delete on-device data.** You can view transcripts and translations in History. To remove app data from your device, including history, preferences, and local usage records, use Delete App in iOS. You can manage existing backups separately using your device's backup settings.
+- **Access and delete on-device data.** You can view and delete individual sessions, selected sessions, or all sessions in History. Use Delete App in iOS to remove the app’s history and preferences. iOS may retain the most recent weekly usage timestamp in the device’s Keychain after deletion. You can manage existing backups separately using your device's backup settings.
 - **Manage your subscription.** You can manage or cancel your subscription in iOS under Settings → Apple Account → Subscriptions. To access or submit a request about account or transaction data held by Apple, visit [Apple Data and Privacy](https://privacy.apple.com/).
 
 You can also use the contact details below to request access to, correction of, or deletion of your personal information. We use the contact details and related information you provide to respond to your request. We retain this information for as long as necessary to handle the request, or for any longer period required by applicable law.
@@ -58,7 +58,7 @@ When we update this policy, we will post the revised policy and its effective da
 
 ## 2. 可选的云端AI PRO 翻译
 
-当你选择「云端AI PRO」并确认开始云端翻译后，应用会通过 Apple Intelligence 的私有云计算（Private Cloud Compute）处理字幕，以生成云端译文。请求包含当前已定稿的原文、作为上下文的前面最多两段原文（合计最多发送末尾 1,000 个字符），以及目标语言。原文可能包含播放内容中出现的个人信息。云端请求仅发送翻译所需的文本和指令。
+当你选择「云端AI PRO」并点击「同意并开始云端翻译」后，应用会通过 Apple Intelligence 的私有云计算（Private Cloud Compute）处理字幕，以生成云端译文。请求包含当前已定稿的原文、作为上下文的前面最多两段原文（合计最多发送末尾 1,000 个字符），以及目标语言。原文可能包含播放内容中出现的个人信息。云端请求仅发送翻译所需的文本和指令。
 
 Apple 的私有云计算仅为完成该次请求处理这些数据，并将结果安全返回设备。根据 Apple 的说明，私有云计算不会保留请求数据或结果，Apple 也无法访问其中处理的数据。应用会将收到的云端译文写入本机历史记录。[Apple Intelligence 与隐私](https://support.apple.com/en-euro/guide/iphone/iphe3f499e0e/ios)
 
@@ -68,16 +68,16 @@ Apple 的私有云计算仅为完成该次请求处理这些数据，并将结�
 
 ## 4. 订阅与免费使用额度
 
-Apple App Store 负责订阅购买、付款和恢复购买。应用通过 Apple 的 StoreKit 读取并验证本应用的交易信息及订阅权益，用于确认哪些功能可用。应用在设备上缓存经验证的首次获取应用日期和每周免费会话的使用时间，用于计算免费试用期和每周额度。应用无法取得你的银行卡号或完整支付资料。[App Store 与隐私](https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/)
+Apple App Store 负责订阅购买、付款和恢复购买。应用通过 Apple 的 StoreKit 读取并验证本应用的交易信息及订阅权益，用于确认哪些功能可用。应用在设备上缓存经验证的首次获取日期，用于计算免费试用期。最近一次每周免费会话的使用时间保存在设备钥匙串，用于计算每周额度。同一设备重装后，App 可读取仍保留的记录。应用无法取得你的银行卡号或完整支付资料。[App Store 与隐私](https://www.apple.com.cn/legal/privacy/data/zh-cn/app-store/)
 
 ## 5. 数据共享与保护
 
-应用使用 Apple 的服务完成上述云端翻译和 App Store 交易。对应用向第三方提供的个人信息，我们要求接收方提供与本政策及适用的 App Store 审核指南同等的隐私保护。应用未接入第三方广告或分析 SDK，我们不会出售个人信息，或将个人信息用于广告追踪。[Apple 客户隐私政策](https://www.apple.com.cn/legal/privacy/)
+Apple 私有云计算是应用唯一的云端翻译服务。应用也使用 Apple 的服务处理 App Store 交易。对应用向第三方提供的个人信息，我们要求接收方提供与本政策及适用的 App Store 审核指南同等的隐私保护。应用未接入第三方广告或分析 SDK，我们不会出售个人信息，或将个人信息用于广告追踪。[Apple 客户隐私政策](https://www.apple.com.cn/legal/privacy/)
 
 ## 6. 停止处理、查看和删除数据
 
 - **停止音频和云端处理。** 你可以在应用内停止翻译，或从 iOS 停止屏幕共享，以结束当前会话。后续可选择「端侧 AI」，或取消云端翻译确认，避免发送新的云端翻译请求。
-- **查看和删除本机数据。** 你可以在「历史记录」中查看字幕和译文。你可以通过 iOS 的「删除 App」移除设备上的应用数据，包括历史记录、偏好设置和本机额度记录。你可以通过设备的备份管理功能另行管理已有备份。
+- **查看和删除本机数据。** 你可以在「历史记录」中查看原文和译文，以及删除单条、所选或全部会话。你可以通过 iOS 的「删除 App」移除历史记录和偏好设置。最近一次每周免费会话的使用时间可能仍保留在设备钥匙串中。你可以通过设备的备份管理功能另行管理已有备份。
 - **管理订阅。** 你可以在 iOS「设置 → Apple 账户 → 订阅」中管理或取消订阅。Apple 持有的账户及交易资料可通过 [Apple 数据与隐私](https://privacy.apple.com/) 查询或申请处理。
 
 你也可以通过下方联系方式提出访问、更正或删除个人信息的请求。为回复你的请求，我们会使用你主动提供的联系方式和相关信息，并在处理请求所需的期间内保留这些信息。适用法律要求继续保留的，按法定期间保留。
