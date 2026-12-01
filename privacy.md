@@ -30,7 +30,7 @@ Apple Private Cloud Compute is the app’s only cloud translation provider. The 
 
 ## 6. Stopping Processing, Accessing Data, and Deleting Data
 
-- **Stop audio and cloud processing.** Stop translation in the app or stop screen sharing in iOS to end the current session. For future sessions, choose On-Device AI or decline the cloud translation prompt. If you choose Agree and Don’t Ask Again, the app saves your consent on this device. To restore the prompt for future sessions, go to Settings → Clear Saved Cloud Translation Consent.
+- **Stop audio and cloud processing.** Stop translation in the app or stop screen sharing in iOS to end the current session. For future sessions, choose On-Device AI or decline the cloud translation prompt. If you choose Agree and Don’t Ask Again, the app saves your consent on this device. To restore the prompt for future sessions, select Clear Saved Cloud Translation Consent in the Cloud AI PRO panel.
 - **Access and delete on-device data.** You can view and delete individual sessions, selected sessions, or all sessions in History. Use Delete App in iOS to remove the app’s history and preferences. iOS may retain the most recent weekly usage timestamp in the device’s Keychain after deletion. You can manage existing backups separately using your device's backup settings.
 - **Manage your subscription.** You can manage or cancel your subscription in iOS under Settings → Apple Account → Subscriptions. To access or submit a request about account or transaction data held by Apple, visit [Apple Data and Privacy](https://privacy.apple.com/).
 
@@ -76,7 +76,7 @@ Apple 私有云计算是应用唯一的云端翻译服务。应用也使用 Appl
 
 ## 6. 停止处理、查看和删除数据
 
-- **停止音频和云端处理。** 你可以在应用内停止翻译，或从 iOS 停止屏幕共享，以结束当前会话。后续可选择「端侧 AI」或取消云端翻译确认。如果选择「同意，下次不再询问」，应用会在本机保存你的授权。你可以在「设置 → 清除已保存的云端授权」恢复后续会话的确认提示。
+- **停止音频和云端处理。** 你可以在应用内停止翻译，或从 iOS 停止屏幕共享，以结束当前会话。后续可选择「端侧 AI」或取消云端翻译确认。如果选择「同意，下次不再询问」，应用会在本机保存你的授权。你可以在「云端AI PRO」模式卡片中点击「清除已保存的云端授权」，恢复后续会话的确认提示。
 - **查看和删除本机数据。** 你可以在「历史记录」中查看原文和译文，以及删除单条、所选或全部会话。你可以通过 iOS 的「删除 App」移除历史记录和偏好设置。最近一次每周免费会话的使用时间可能仍保留在设备钥匙串中。你可以通过设备的备份管理功能另行管理已有备份。
 - **管理订阅。** 你可以在 iOS「设置 → Apple 账户 → 订阅」中管理或取消订阅。Apple 持有的账户及交易资料可通过 [Apple 数据与隐私](https://privacy.apple.com/) 查询或申请处理。
 
